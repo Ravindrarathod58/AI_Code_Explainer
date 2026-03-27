@@ -16,7 +16,7 @@ export default function Editor({ value, onChange, onRun }) {
       monaco.KeyMod.CtrlCmd | monaco.KeyCode.Enter,
       () => onRun && onRun()
     );
-
+    // dfhihriuhdruigheruihui
     // Focus editor
     editor.focus();
   };
